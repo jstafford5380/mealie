@@ -95,13 +95,13 @@ def reset_branding_settings():
 
 def test_public_about_get_app_info_branding_defaults(api_client: TestClient, reset_branding_settings):
     branding = reset_branding_settings
-    branding.name = "Mealie"
+    branding.name = "OmNom"
     branding.logo_path = None
 
     response = api_client.get(api_routes.app_about)
     as_dict = response.json()
 
-    assert as_dict["brandingName"] == "Mealie"
+    assert as_dict["brandingName"] == "OmNom"
     assert as_dict["brandingLogoUrl"] is None
 
     assert api_client.get(api_routes.app_about_branding_logo).status_code == 404

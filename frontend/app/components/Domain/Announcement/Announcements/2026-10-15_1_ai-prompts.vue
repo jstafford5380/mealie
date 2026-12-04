@@ -1,7 +1,7 @@
 <template>
   <div>
     <p>
-      The instructions Mealie gives your AI provider can now be customized directly in Mealie. Add your own
+      The instructions OmNom gives your AI provider can now be customized directly in OmNom. Add your own
       instructions to every prompt at once (for example, "always use metric units"), add to a single prompt,
       or replace one entirely.
     </p>

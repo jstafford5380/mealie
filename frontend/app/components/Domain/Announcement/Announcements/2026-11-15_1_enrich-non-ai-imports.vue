@@ -1,7 +1,7 @@
 <template>
   <div>
     <p>
-      AI can now enrich recipes that were imported without it. When a recipe is imported from a site Mealie
+      AI can now enrich recipes that were imported without it. When a recipe is imported from a site OmNom
       can read on its own, your AI provider can fill in details the site doesn't provide, such as which
       ingredients each step uses and how long each step takes.
     </p>

@@ -119,7 +119,7 @@ async def lifespan_fn(_: FastAPI) -> AsyncGenerator[None]:
 
 
 app = FastAPI(
-    title="Mealie",
+    title="OmNom",
     description=description,
     version=APP_VERSION,
     docs_url=settings.DOCS_URL,

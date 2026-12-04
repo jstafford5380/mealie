@@ -154,9 +154,7 @@ class MealPlanICalService(BaseService):
         entries = [e for e in entries if self._include(e, query)]
 
         tz: tzinfo = ZoneInfo(query.tz) if query.tz else tzlocal()
-        return self.build_calendar(
-            entries, query, tz, calendar_name=f"Mealie - {household.name}", group_slug=group.slug
-        )
+        return self.build_calendar(entries, query, tz, calendar_name=f"OmNom - {household.name}", group_slug=group.slug)
 
     @staticmethod
     def _include(entry: PlanEntryOut, query: MealPlanICalQuery) -> bool:
